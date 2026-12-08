@@ -33,9 +33,9 @@ class Controller:
             if kind not in KINDS:raise ValueError('不支持的任务类型')
             if request_key is not None and (not isinstance(request_key,str) or not 8<=len(request_key)<=100):raise ValueError('提交标识长度应为 8–100 字符')
             attachments=normalize(attachments if attachments is not None else [])
+            budget=normalize_budget(budget,self.harness.max_calls)
             prior=self.store.existing_request(request_key,title,prompt,self.model.identity(),kind,attachments,budget)
             if prior:return prior
-            budget=normalize_budget(budget,self.harness.max_calls)
             if budget['max_calls']>self.harness.max_calls:raise ValueError('任务预算不能超过工作台的请求上限')
             if sum(t['status']=='queued' for t in self.store.tasks())>=12:raise ValueError('等待队列已满，请等待或取消部分任务')
             return self.store.create(title,prompt,self.model.identity(),kind,request_key,attachments,budget)
