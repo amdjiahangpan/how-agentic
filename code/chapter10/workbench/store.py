@@ -69,12 +69,14 @@ class Store:
                 db.execute('INSERT INTO tasks(id,title,prompt,status,stage,created,updated,service,kind,request_key,attachments,budget) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)',
                            (ident,title,prompt,'queued','等待执行位置',now,now,json.dumps(service),kind,request_key,json.dumps(attachments or []),json.dumps(budget)))
                 db.execute('INSERT INTO spans VALUES(?,?,?,?,?,?)',(uuid.uuid4().hex,ident,'queue',now,None,'running'))
+                # A failed journal write must not leave an accepted task behind.
+                db.execute('INSERT INTO events(task,at,kind,body) VALUES(?,?,?,?)',
+                           (ident,now,'created',json.dumps('任务已加入队列',ensure_ascii=False)))
         except sqlite3.IntegrityError:
             if request_key:
                 prior=self.existing_request(request_key,title,prompt,service,kind,attachments,budget)
                 if prior:return prior
             raise
-        self.event(ident,'created','任务已加入队列')
         return self.get(ident)
     def get(self,ident):
         with self.connect() as db: row=db.execute('SELECT * FROM tasks WHERE id=?',(ident,)).fetchone()
