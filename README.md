@@ -70,9 +70,9 @@
 
 ### PDF 版本下载
 
-  ***本 How-Agentic PDF 教程完全开源免费。为防止各类营销号加水印后贩卖给多智能体系统初学者，我们将在 PDF 文件中添加不影响阅读的 Datawhale 开源标志水印，敬请谅解～***
+  ***本 How-Agentic PDF 教程完全开源免费。为防止各类营销号加水印后贩卖给多智能体系统初学者，我们已在 PDF 文件中添加不影响阅读的 Datawhale 开源标志水印，敬请谅解～***
 
-> *How-Agentic PDF：制作中，预计两周内发布，届时更新下载链接。*
+> *How-Agentic PDF：[V1.0.0](https://github.com/datawhalechina/how-agentic/releases/tag/V1.0.0) 已发布（2026-12-09）。[中文版下载](https://github.com/datawhalechina/how-agentic/releases/download/V1.0.0/How-Agentic-V1.0.0-20261209.pdf) | [英文版下载](https://github.com/datawhalechina/how-agentic/releases/download/V1.0.0/How-Agentic-EN-V1.0.0-20261209.pdf)。*
 >
 > *How-Agentic PDF 国内下载地址：待补充。*
 
