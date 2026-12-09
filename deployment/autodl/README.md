@@ -1,10 +1,24 @@
 # 教程配套 AutoDL 环境
 
-- **公共镜像入口**：[AutoDL 公共镜像（待补充）](#)
+- **社区镜像入口**：[AutoDL 社区镜像（`how-agentic-lab-v1.0.1`）](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1)
 
-配套镜像提供固定版本的 Python、按实验隔离的虚拟环境、教程源码与共用材料。进入 `/root/how-agentic` 后，可按[开始使用](开始使用.md)选择实验、准备材料并启动运行。公共镜像目前仍待新实例验收与发布，具体核查范围见[环境验证说明](VALIDATION.md)。
+配套镜像提供固定版本的 Python、按实验隔离的虚拟环境、教程源码与共用材料。创建实例并进入 `/root/how-agentic` 后，可按[开始使用](开始使用.md)选择实验、准备材料并启动运行，具体核查范围与使用边界见[环境验证说明](VALIDATION.md)。
 
-镜像只保留实验代码、运行指南、环境配置和配套资源，不收录教材正文及阅读网站。最新正文请在 [GitHub 教材仓库](https://github.com/datawhalechina/how-agentic)阅读。
+镜像只保留实验代码、运行指南、环境配置和配套资源，不收录教材正文及阅读网站。最新正文请在 [在线阅读网站](https://datawhalechina.github.io/how-agentic/zh/) 或 [GitHub 教材仓库](https://github.com/datawhalechina/how-agentic)阅读。
+
+## 快速开机与首次进入
+
+1. **点击链接创建实例**：通过上方[社区镜像入口](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1)直接选卡并创建实例，无需在基础镜像列表中手动查找。
+2. **提前确认数据盘与计费方式**：仅运行第 1 至 7 章 CPU/API 实验，或单独运行实验 5-5、9-2，免费 50GB 数据盘即可满足需求。若计划完整训练第 8 章强化学习实验，建议在创建或扩容阶段预留充足数据盘（实验 8-1 建议 100GB，实验 8-3 建议 250GB），具体容量估算与显存参考见[开始使用](开始使用.md#显存与验收配置)。GPU 训练实验建议先以无卡模式准备材料，完成后再开启 GPU。
+3. **打开终端核对材料与配置**：在 AutoDL 控制台打开 JupyterLab 终端，进入 `/root/how-agentic` 完成首次检查：
+
+```bash
+cd /root/how-agentic
+how-agentic materials
+how-agentic list
+```
+
+需要调用模型服务时，继续运行 `how-agentic configure` 填写接口配置，随后按[开始使用](开始使用.md)启动对应章节实验。
 
 ## 选择学习内容
 
@@ -22,7 +36,7 @@
 
 CPU 与 API 环境以及小型分词器、检索模型已预置在系统盘中。四套 GPU 环境的固定压缩包也已预置，按需直接解压到数据盘，无需再次下载。大模型与大型示范数据仍按实验从 ModelScope 下载，采用固定版本与 SHA-256 校验，无需配置下载平台的 Token。
 
-训练实验可先在无卡模式执行 `how-agentic prepare 5-5`（其他实验编号为 `8-1`、`8-3`、`9-2`），一次准备对应环境、模型和训练输入。加 `--plan` 可先查看空间预算；准备完成后再开 GPU，执行对应的 `check-gpu`。系统盘预置包保留供重复使用，缺包时临时下载的归档则在恢复成功后清理。模型和个人结果保留。独立的 `install-gpu` 与 `models` 命令仍可分别使用，所有准备命令都不会启动训练。
+训练实验可先在无卡模式执行 `how-agentic prepare 5-5`（其他实验编号为 `8-1`、`8-3`、`9-2`），一次准备对应环境、模型和训练输入。加 `--plan` 可先查看空间预算，准备完成后再开 GPU 执行对应的 `check-gpu`。系统盘预置包保留供重复使用，缺包时临时下载的归档则在恢复成功后清理，模型和个人结果保留。独立的 `install-gpu` 与 `models` 命令仍可分别使用，所有准备命令都不会启动训练。
 
 共用资源存放在教程根目录下的 `resources/` 中，与 `code/` 并列。请先运行 `how-agentic materials` 校验文件完整性，再按对应章节指南操作。下载来源与手动放置方法见[全书材料准备](../../code/MATERIALS.md)。
 

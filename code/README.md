@@ -51,13 +51,13 @@ how-agentic/
 
 ### AutoDL 镜像
 
-对于需要 GPU 或较复杂依赖配置的实验，可以直接使用配套的 AutoDL 公共镜像，也可按各章指南在本机或其他云端环境中独立配置。
+对于需要 GPU 或较复杂依赖配置的实验，可以直接使用配套的 AutoDL 社区镜像，也可按各章指南在本机或其他云端环境中独立配置。
 
-- **公共镜像入口**：[AutoDL 公共镜像（待补充）](#)
-- **环境说明与检查脚本**：见[AutoDL 环境指南](../deployment/autodl/README.md)
+- **一键创建实例**：[AutoDL 社区镜像（`how-agentic-lab-v1.0.1`）](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1)
+- **环境说明与检查脚本**：见[AutoDL 环境指南](../deployment/autodl/README.md)与[开始使用](../deployment/autodl/开始使用.md)
 - **覆盖范围**：预置 CPU 与 API 环境、第 5、8、9 章 GPU 训练环境压缩包及共用实验材料。镜像不含 Docker、第 10 章沙盒环境以及第 9 章物理仿真与交互渲染环境，相关章节请按本机或独立环境指南运行。
 
-公共镜像地址将在新实例完成验收后补充到上方入口。使用前请先核对对应章节的硬件与依赖要求。
+创建实例前请先核对对应章节的显存与数据盘容量要求。GPU 训练实验建议先以无卡模式准备材料，再开启 GPU 运行，以减少等待下载阶段的算力开销。
 
 ### AMD 算力支持（Radeon Cloud + Token Factory）
 

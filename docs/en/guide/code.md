@@ -51,13 +51,13 @@ The unified resource bundle contains recorded experiment runs, selected media as
 
 ### AutoDL Image
 
-For experiments requiring GPUs or complex dependency stacks, you can use the companion AutoDL public image directly, or set up environments independently on a local machine or another cloud provider.
+For experiments requiring GPUs or complex dependency stacks, you can launch the companion AutoDL community image directly, or set up environments independently on a local machine or another cloud provider.
 
-- **Public Image Entry**: [AutoDL Public Image (Coming Soon)](#)
-- **Environment Guide & Diagnostics**: See the [AutoDL Environment Guide](../../../deployment/autodl/README.md)
+- **One-Click Image Launch**: [AutoDL Community Image (`how-agentic-lab-v1.0.1`)](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1)
+- **Environment Guide & Diagnostics**: See the [AutoDL Environment Guide](../../../deployment/autodl/README.md) and [Quick Start](../../../deployment/autodl/开始使用.md)
 - **Coverage**: Pre-packages CPU and API environments, GPU training environment archives for Chapters 5, 8, and 9, and shared experiment materials. The image does not include Docker, the Chapter 10 sandbox environment, or the Chapter 9 physics simulation and interactive rendering stack — run those chapters using their local or standalone guides.
 
-The public image URL will be added once verification on fresh instances completes. Check each chapter's hardware and dependency requirements before starting.
+Check each chapter's GPU memory and data-disk requirements before launching an instance. For GPU training experiments, prepare materials in CPU-only (no-GPU) mode first, then switch to GPU mode to avoid paying GPU time while downloading checkpoints.
 
 ### AMD Compute Support (Radeon Cloud + Token Factory)
 

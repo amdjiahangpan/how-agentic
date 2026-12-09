@@ -66,7 +66,7 @@ Once you have the shared foundation, pick any chapter according to your interest
 The manuscript and companion code are organized separately so each chapter can be configured and run independently. See the [Companion Code Guide](docs/en/guide/code.md) for full details.
 
 - **Local Execution**: Open the target chapter folder and follow its `README.md` to set up the environment. For chapters requiring shared datasets or assets, download and unpack the unified resource bundle once following [`resources/下载与放置.md`](resources/下载与放置.md).
-- **Cloud Execution (Recommended for GPU Chapters)**: Use the [AutoDL Public Image (Coming Soon)](#), which pre-packages CPU/API environments, GPU environments for Chapters 5, 8, and 9, and shared assets. See the [AutoDL Environment Guide](deployment/autodl/README.md) for instructions, and [AMD Compute Support](deployment/amd/README_EN.md) for AMD Radeon Cloud GPU instances, public template launch, and free Token Factory APIs.
+- **Cloud Execution (Recommended for GPU Chapters)**: Use the [AutoDL Community Image (`how-agentic-lab-v1.0.1`)](https://www.autodl.art/i/datawhalechina/how-agentic/how-agentic-lab-v1.0.1), which pre-packages CPU/API environments, GPU environments for Chapters 5, 8, and 9, and shared assets. See the [AutoDL Environment Guide](deployment/autodl/README.md) for setup instructions, and [AMD Compute Support](deployment/amd/README_EN.md) for AMD Radeon Cloud GPU instances, public template launch, and free Token Factory APIs.
 
 ### PDF Download
 
