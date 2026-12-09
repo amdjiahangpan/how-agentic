@@ -153,7 +153,9 @@
 
 ## 📜 开源协议
 
-本作品采用<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议</a>进行许可。
+本作品采用[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议（CC BY-NC-SA 4.0）](LICENSE)进行许可，亦可查看[官方许可说明](https://creativecommons.org/licenses/by-nc-sa/4.0/)。
+
+仓库中引用或包含的第三方代码、数据、图片及其他材料遵循各自的原始许可证与署名要求；本项目的许可声明不替代这些材料的原始许可。
 
 ---
 

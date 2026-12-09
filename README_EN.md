@@ -151,7 +151,9 @@ If How-Agentic helps your research or engineering work, feel free to cite it:
 
 ## 📜 License
 
-This work is licensed under the <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
+This work is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](LICENSE). See also the [official license summary](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+Third-party code, data, images, and other materials referenced or included in this repository remain subject to their respective original licenses and attribution requirements. This project's license statement does not replace those original licenses.
 
 ---
 
